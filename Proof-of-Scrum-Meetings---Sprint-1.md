@@ -603,11 +603,11 @@ Maybe we can ask rylen I'm not sure otherwise😢
 * Database Creation
 * We are working really well as a group
 
-### What we are struggling with
+### What we are struggling with:
 * Reading CSV file into DB (access denied)
 * Testing incomplete due to a delay with the csv file
 
-### What can we improve on
+### What can we improve on:
 * Better UI for the dashboard
 * Fix relations in DB
 
