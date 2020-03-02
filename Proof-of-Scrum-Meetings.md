@@ -594,3 +594,20 @@ Yesterday I tried coding the whole CSV thing again using a different approach. S
 ‎[2020/03/01, 12:18:09 PM] Uwais: ‎image omitted
 [2020/03/01, 12:19:26 PM] Banica Manga: .... I don't know.... 😓
 Maybe we can ask rylen I'm not sure otherwise😢
+
+## Sprint 1 Review Team Meeting
+
+### What did we accomplish:
+* All Views complete 
+* Dashboard template
+* Database Creation
+* We are working really well as a group
+
+### What we are struggling with
+* Reading CSV file into DB (access denied)
+* Testing incomplete due to a delay with the csv file
+
+### What can we improve on
+* Better UI for the dashboard
+* Fix relations in DB
+
