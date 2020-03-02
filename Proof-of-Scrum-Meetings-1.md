@@ -595,7 +595,7 @@ Yesterday I tried coding the whole CSV thing again using a different approach. S
 [2020/03/01, 12:19:26 PM] Banica Manga: .... I don't know.... 😓
 Maybe we can ask rylen I'm not sure otherwise😢
 
-## Sprint 1 Review Team Meeting
+## SPRINT RETROSPECTIVE MEETING
 
 ### What did we accomplish:
 * All Views complete 
@@ -610,4 +610,6 @@ Maybe we can ask rylen I'm not sure otherwise😢
 ### What can we improve on
 * Better UI for the dashboard
 * Fix relations in DB
+
+## SPRINT REVIEW MEETING
 
