@@ -15,3 +15,6 @@ This diagram illustrates the different system components. The Web Browser sends 
 ## Physical View
 
 ## Process View
+###Activity Diagram
+This diagram shows the flow of the system according to the process the system will go through during each step.This provides some coordination to the system. It also takes into account the features in the system. 
+
