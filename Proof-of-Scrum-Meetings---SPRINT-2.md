@@ -1,7 +1,7 @@
 ## BACKLOG REFINEMENT MEETING
 (These are items which the software development team envision to be complete at the end of the course)
 
-_As per sprint review meeting, login and additional admin will be lower prioritised. _
+_As per sprint review meeting, login and additional admin will be lower prioritised._
 
 * The system must have a professional looking, user friendly dashboard for ease of use by users
 * The dashboard must display graphs of the given data for interpretation
