@@ -23,5 +23,4 @@ This diagram shows the flow of the system according to the process the system wi
 ### Sequence Diagram 
 This diagram shows the sequence in which the objects of the system interact with one another. The user will interact with the web page and the web page will interact with the database to retrieve the relevant data the user requires to login and to filter the data.
 
-
-
+![Sequence Diagram](https://user-images.githubusercontent.com/61242987/80744773-7d42d380-8b1f-11ea-8198-969d35bb06c6.png)
