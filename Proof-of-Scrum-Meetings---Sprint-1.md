@@ -1,11 +1,10 @@
 ## INITIAL MEETING WITH PRODUCT OWNER
 
-Date: 24 February 2019
+Date: 24 February 2020
 
 Time: 12:15 - 12:30
 
-Location: MSL – Ritesh Ajoodha’s Office
-
+Location: MSL – UG17
 ### Attendees
 * Ritesh Ajoodha
 * Aaliya Makda
@@ -612,4 +611,20 @@ Maybe we can ask rylen I'm not sure otherwise😢
 * Fix relations in DB
 
 ## SPRINT REVIEW MEETING
+
+Date: 9 March 2020
+
+Time: 12:45 - 13:15
+
+Location: MSL – UG17
+
+### Attendees
+* Ritesh Ajoodha
+* Aaliya Makda
+* Craig Sevell
+* Iman Ahmed
+
+
+### Discussion
+
 
