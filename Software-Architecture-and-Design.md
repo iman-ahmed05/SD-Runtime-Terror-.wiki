@@ -16,7 +16,12 @@ This diagram illustrates the different system components. The Web Browser sends 
 
 ## Process View
 ### Activity Diagram
-This diagram shows the flow of the system according to the process the system will go through during each step.This provides some coordination to the system. It also takes into account the features in the system. 
+This diagram shows the flow of the system according to the process the system will go through during each step. In this system the user enters their login details and will be granted access if their credentials are correct. From there the user will be sent to dashboard where they can either just view the main data displayed or filter the data to their liking.
+
+![Acticity Diagram without Admin](https://user-images.githubusercontent.com/61242987/80744003-47e9b600-8b1e-11ea-8bd2-d6b059165e36.png)
+
+### Sequence Diagram 
+This diagram shows the sequence in which the objects of the system interact with one another. The user will interact with the web page and the web page will interact with the database to retrieve the relevant data the user requires to login and to filter the data.
 
 
 
