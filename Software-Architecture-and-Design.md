@@ -12,8 +12,10 @@ This diagram illustrates the different system components. The Web Browser sends 
 
 ### Class Diagram
 
-### Physical View
-## Deployment Diagram
+## Physical View
+### Deployment Diagram
+This view depicts how the application is connected to the user by showing how data is physically stored and processed, as well as how software components are interconnected on the physical layer.
+
 ![Blank Diagram](https://user-images.githubusercontent.com/61203750/80758302-c1d96980-8b35-11ea-8c31-d198a3e39537.png)
 
 
