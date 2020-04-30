@@ -1,3 +1,3 @@
-## Development View
+# Development View
 
-# Component Diagram
+### Component Diagram
