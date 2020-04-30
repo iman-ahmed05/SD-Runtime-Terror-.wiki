@@ -24,6 +24,10 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 
   USER STORY 2: As a lecturer, I would like to filter excluded students based on age for research questions
 
+### TASKS for the team to accomplish above user stories (larger tasks)
+
+USER STORY 1: 
+
 
 ## DAILY SCRUM MEETINGS
 
