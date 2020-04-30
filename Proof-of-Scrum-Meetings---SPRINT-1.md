@@ -26,14 +26,14 @@ Location: MSL – UG17
 
 ### Project Backlog:
 (These are items which the software development team envision to be complete at the end of the course)
-•	The system must be able to read in data provided on a spreadsheet to store it in a database
-•	The system must have a professional looking, user friendly dashboard for ease of use by users
-•	The dashboard must display graphs of the given data for interpretation
-•	The system must have login features to prevent unwanted access of the data
-•	The graphs must have a key to distinguish between specified categories of students 
-•	The dashboard must have filter functionality for the user to be able to find specific data
-•	The software development team must document every section of the project for management and maintenance of the system
-•	The software development team must follow test driven development to prevent bugs in the code
+* The system must be able to read in data provided on a spreadsheet to store it in a database
+* The system must have a professional looking, user friendly dashboard for ease of use by users
+* The dashboard must display graphs of the given data for interpretation
+* The system must have login features to prevent unwanted access of the data
+* The graphs must have a key to distinguish between specified categories of students 
+* The dashboard must have filter functionality for the user to be able to find specific data
+* The software development team must document every section of the project for management and maintenance of the system
+* The software development team must follow test driven development to prevent bugs in the code
 
 
 
