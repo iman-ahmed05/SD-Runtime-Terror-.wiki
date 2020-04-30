@@ -626,5 +626,11 @@ Location: MSL – UG17
 
 
 ### Discussion
+* Database does not need to be continuously updated
+* Updating of database could be an additional feature
+* Consider dependant vs independent variables for graphs, dependent variable being time
+* Tabular visualisation not necessary
+* Login and additional admin to be left for later sprints
+* Product owner happy with outcome of Sprint 1
 
 
