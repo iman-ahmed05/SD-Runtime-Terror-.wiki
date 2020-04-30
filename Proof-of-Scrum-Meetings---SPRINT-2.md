@@ -1,5 +1,5 @@
 ## BACKLOG REFINEMENT MEETING
-(These are items which the software development team envision to be complete at the end of the course)
+(These are the remaining items which the software development team envision to be complete at the end of the course)
 
 _As per sprint review meeting, login and additional admin will be lower prioritised._
 
@@ -17,8 +17,10 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 
 ### Sprint 2 Backlog:
 * Graph creation
+USER STORY 1: As a user, I would like the. dashboard to display graphs of the given data for interpretation.
 
 * Data sorting
+As a lecturer, I would like to filter excluded students based on age for research questions
 
 
 ## DAILY SCRUM MEETINGS
