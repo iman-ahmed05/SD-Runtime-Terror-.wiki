@@ -11,6 +11,9 @@ This diagram illustrates the different system components. The Web Browser sends 
 ### State Diagram 
 
 ### Class Diagram
+This diagram depicts a structural breakdown of the computational, communication and behavioural responsibilities of the system. It shows a breakdown of the different classes and related methods within the system. 
+![Copy of Untitled Diagram](https://user-images.githubusercontent.com/61209797/80759549-c4d55980-8b37-11ea-9d07-02ff64b73b52.jpg)
+
 
 ## Physical View
 ### Deployment Diagram
