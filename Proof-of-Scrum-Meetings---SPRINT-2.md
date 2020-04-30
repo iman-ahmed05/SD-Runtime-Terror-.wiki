@@ -27,9 +27,11 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 ### TASKS for the team to accomplish above user stories (larger tasks)
 
 USER STORY 1: 
+
 * 
 
 USER STORY 2: 
+
 * 
 
 ## DAILY SCRUM MEETINGS
