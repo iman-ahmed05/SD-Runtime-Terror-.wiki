@@ -12,7 +12,10 @@ This diagram illustrates the different system components. The Web Browser sends 
 
 ### Class Diagram
 
-## Physical View
+### Physical View
+## Deployment Diagram
+![Blank Diagram](https://user-images.githubusercontent.com/61203750/80758302-c1d96980-8b35-11ea-8c31-d198a3e39537.png)
+
 
 ## Process View
 ### Activity Diagram
