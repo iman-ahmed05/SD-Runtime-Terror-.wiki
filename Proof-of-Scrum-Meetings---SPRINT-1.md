@@ -42,21 +42,21 @@ Location: MSL – UG17
 ## SPRINT PLANNING MEETING
 
 ### Sprint 1 Backlog:
-*** Documentation of the project**
+* Documentation of the project
  
   USER STORY 1: As the software development team, we need to create higher architectural diagrams for management of the system 
 
-* * System must be able to take data in a spreadsheet format and must be able to store it in an automatically updatable database
+* System must be able to take data in a spreadsheet format and must be able to store it in an automatically updatable database
 
   USER STORY 2: As the software development team, we want to create a relational database to prevent duplicate records 
 
   USER STORY 3: The system must be able to read a CSV file and store the data in the already created database to display on the dashboard 
 
-*** Professional looking, user friendly dashboard **
+* Professional looking, user friendly dashboard 
 
   USER STORY 4: As a user, I want to be able to view data in graph format to see excluded students 
 
-*** Software development team to follow test driven development **
+* Software development team to follow test driven development 
 
   USER STORY 5: As the software development team, we want to set up J-Unit testing to follow test driven development practices 
 
