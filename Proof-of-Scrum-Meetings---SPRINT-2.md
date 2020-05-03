@@ -27,10 +27,12 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 ### TASKS for the team to accomplish above user stories (larger tasks)
 
 USER STORY 1: 
-* .
+* Build the graphs and UI
+* Display the queries on the graphs
 
 USER STORY 2: 
-* .
+* Connect the MySQL database to the system
+* Create queries for the relevant filters
 
 ## DAILY SCRUM MEETINGS
 
