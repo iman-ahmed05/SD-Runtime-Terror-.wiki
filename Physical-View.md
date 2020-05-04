@@ -1,2 +1,0 @@
-This view depicts how the application is connected to the user by showing how data is physically stored and processed, as well as how software components are interconnected on the physical layer.
-![page-01](https://user-images.githubusercontent.com/61203750/80894144-e02b9a80-8cd8-11ea-98b4-8ea9f1823ccf.jpg)
