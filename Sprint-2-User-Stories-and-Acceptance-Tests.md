@@ -1,8 +1,8 @@
 The user stories below are accomplished by completing the following tasks:
-•	Connect the MySQL database to the system
-•	Create Queries for the relevant filters 
-•	Build the Graphs and UI
-•	Display the queries on the Graphs
+****Connect the MySQL database to the system
+****Create Queries for the relevant filters 
+****Build the Graphs and UI
+****Display the queries on the Graphs
 
 ### User story 1: 
 As a researcher, I would like to find out the total registrations for each year from the given data in order to track student enrollment growth.
