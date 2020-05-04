@@ -19,12 +19,14 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 * Graph creation
 
   USER STORY 1: As a researcher, I would like to find out the total registrations for each year from the given data in order to track student enrolment growth
+
   ACCEPTANCE TEST: A pie chart id displayed with all registrations in percentage format to track enrolment growth
 
 
 * Data sorting
 
-  USER STORY 2: As a researcher, I would like to see the number of students based on their outcome status between the years 2008 and 2018 to track the rate of exclusions.
+  USER STORY 2: As a researcher, I would like to see the number of students based on their outcome status between the years 2008 and 2018 to track the rate of exclusions
+
   ACCEPTANCE TEST: A bar graph is displayed that separates students based on their status for each year from 2008 to 2018
 
 
