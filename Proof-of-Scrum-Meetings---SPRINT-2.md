@@ -579,5 +579,6 @@ And for 2 a bar graph
 
 
 ## SPRINT REVIEW MEETING
+![IMG_4583](https://user-images.githubusercontent.com/61161736/80964672-95fa0480-8e11-11ea-8194-056e1b4f7422.JPG)
 
 
