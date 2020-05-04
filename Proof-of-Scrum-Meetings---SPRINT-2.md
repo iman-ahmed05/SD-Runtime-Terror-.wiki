@@ -16,14 +16,11 @@ _As per sprint review meeting, login and additional admin will be lower prioriti
 ## SPRINT PLANNING MEETING
 
 ### Sprint 2 Backlog:
-* Graph creation
+
 
   USER STORY 1: As a researcher, I would like to find out the total registrations for each year from the given data in order to track student enrolment growth
 
   ACCEPTANCE TEST: A pie chart id displayed with all registrations in percentage format to track enrolment growth
-
-
-* Data sorting
 
   USER STORY 2: As a researcher, I would like to see the number of students based on their outcome status between the years 2008 and 2018 to track the rate of exclusions
 
@@ -568,11 +565,19 @@ And for 2 a bar graph
 ## SPRINT RETROSPECTIVE MEETING
 
 ### What did we accomplish:
+* Established connection between the database and app
+* Testing has been completed
+* Displaying of graphs and UI
 
 ### What we are struggling with:
+* Using results from MySQL queries for the graphs
+* TravisCI build failing for unknown reason
 
 ### What can we improve on:
+* A better looking UI
+* Add filtering and multiple graph options
 
 
 ## SPRINT REVIEW MEETING
+
 
