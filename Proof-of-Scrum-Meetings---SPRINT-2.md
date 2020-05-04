@@ -579,8 +579,8 @@ And for 2 a bar graph
 
 
 ## SPRINT REVIEW MEETING
-Below is communication sent out to Ritesh Ajoodha, still awaiting reply.
+_Meeting with product owner to be held on 6 May_
 
-![IMG_4583](https://user-images.githubusercontent.com/61161736/80964672-95fa0480-8e11-11ea-8194-056e1b4f7422.JPG)
+![IMG_4585](https://user-images.githubusercontent.com/61161736/80966015-ee320600-8e13-11ea-9280-540250738c4b.JPG)
 
 
