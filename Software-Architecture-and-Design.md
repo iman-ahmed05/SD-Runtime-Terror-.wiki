@@ -33,7 +33,10 @@ This diagram shows the sequence in which the objects of the system interact with
 
 ![Sequence Diagram](https://user-images.githubusercontent.com/61242987/80744773-7d42d380-8b1f-11ea-8198-969d35bb06c6.png)
 
-## Process View
-### Activity Diagram
+## Use-Case Diagram
+
+This diagram shows the functions of the system and the actors that participate in the system. We have 2 actors namely, Lecturer's and student Researcher's.
+
+![Use Case Diagram](https://user-images.githubusercontent.com/61242987/82738298-ed1b3700-9d36-11ea-8016-aeaa0c43d5ee.jpg)
 
 
