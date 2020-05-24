@@ -292,3 +292,10 @@ I'll pull all the new changes and add them to my changes
 
 
 ## SPRINT REVIEW MEETING
+
+Date: 25 May 2020
+
+Time: 14:45 - 15:15
+
+Location: Google Meet
+
