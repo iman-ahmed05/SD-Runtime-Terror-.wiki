@@ -579,8 +579,26 @@ And for 2 a bar graph
 
 
 ## SPRINT REVIEW MEETING
-_Meeting with product owner to be held on 6 May_
 
-![IMG_4585](https://user-images.githubusercontent.com/61161736/80966015-ee320600-8e13-11ea-9280-540250738c4b.JPG)
+Date: 6 May 2020
 
+Time: 16:00 - 16:15
+
+Location: Google Meet
+
+### Attendees
+* Ritesh Ajoodha
+* Aaliya Makda
+* Banica Manga
+* Craig Sevell
+* Iman Ahmed
+* Uwais Suliman
+
+
+### Discussion
+* Multiple filter options required for graphs
+* Multiple graphs to be displayed per filter
+* Professional-looking dashboard required - user friendly
+* Login and additional admin to be left for later sprints
+* Product owner happy with outcome of Sprint 2
 
