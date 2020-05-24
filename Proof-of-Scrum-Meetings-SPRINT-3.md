@@ -281,7 +281,7 @@ I'll pull all the new changes and add them to my changes
 ### What did we accomplish:
 * Established data transfer between database and graphs
 * Creation of a professional-looking dashboard
-* 
+
 
 ### What we are struggling with:
 * Allowing for multiple filters to be selected at a time
