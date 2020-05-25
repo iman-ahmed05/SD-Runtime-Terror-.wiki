@@ -16,19 +16,22 @@ _As per sprint review meeting, having multiple graphs per filter will be priorit
 
   USER STORY 1: As a designer, I would like to connect a database to the system to access the data in the dashboard.
 
-  ACCEPTANCE TEST: When the system starts up, the database is connected and the system can access the data.
+_  ACCEPTANCE TEST: When the system starts up, the database is connected and the system can access the data._
+
 
   USER STORY 2: As a user I need to have a user friendly dashboard to propose research questions.
 
-  ACCEPTANCE TEST: The dashboard is easy to navigate and use for research questions.
+_  ACCEPTANCE TEST: The dashboard is easy to navigate and use for research questions._
+
 
 USER STORY 3: As a researcher, I would like to submit queries that return graphs for research questions.
 
-  ACCEPTANCE TEST: When I submit a query, a graph with the results is returned
+_  ACCEPTANCE TEST: When I submit a query, a graph with the results is returned_
 
+__
 USER STORY 4: As a researcher, I would like to have general graphs on display to identify research questions.
 
-  ACCEPTANCE TEST: When a user enters the system, a page with graphs is present.
+_  ACCEPTANCE TEST: When a user enters the system, a page with graphs is present._
 
 
 ### TASKS for the team to accomplish above user stories (larger tasks)
