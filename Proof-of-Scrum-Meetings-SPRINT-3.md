@@ -319,3 +319,18 @@ Time: 14:45 - 15:15
 
 Location: Google Meet
 
+### Attendees
+* Ritesh Ajoodha
+* Aaliya Makda
+* Banica Manga
+* Craig Sevell
+* Iman Ahmed
+* Uwais Suliman
+
+
+### Discussion
+* Multiple filter options required for graphs
+* Login and additional admin to be finally included
+* Product owner extremely happy with outcome of Sprint 3
+* Should there be extra time, to include trend analysis/ additional functionality
+
