@@ -1,9 +1,9 @@
 ## Development View
 
 ### Component Diagram
-This diagram illustrates the different system components. The Web Browser sends an HTTP Request to the Web Server (Servlet handles this). The Servlet then retrieves the requested data from the Database and instantiates to the view. The view is then displayed and returned to the browser. 
+This diagram illustrates the different system components. The user will be interacting with a view. An action is triggered and the relevant controller will handle the action. The model retrieves the request from the database, if data is required, and then is updated. The controller then sends an update to the view. 
 
-![Component Diagram](https://user-images.githubusercontent.com/30703247/80741294-b1b39100-8b19-11ea-941c-504305680f9d.png)
+![Component Diagram](https://user-images.githubusercontent.com/30703247/82793999-142a5380-9e72-11ea-9d38-25cc2f106a63.png)
 
 
 ## Logical View
