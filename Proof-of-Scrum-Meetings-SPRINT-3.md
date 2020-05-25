@@ -14,13 +14,21 @@ _As per sprint review meeting, having multiple graphs per filter will be priorit
 ### Sprint 3 Backlog:
 
 
-  USER STORY 1: 
+  USER STORY 1: As a designer, I would like to connect a database to the system to access the data in the dashboard.
 
-  ACCEPTANCE TEST: 
+  ACCEPTANCE TEST: When the system starts up, the database is connected and the system can access the data.
 
-  USER STORY 2: 
+  USER STORY 2: As a user I need to have a user friendly dashboard to propose research questions.
 
-  ACCEPTANCE TEST: 
+  ACCEPTANCE TEST: The dashboard is easy to navigate and use for research questions.
+
+USER STORY 3: As a researcher, I would like to submit queries that return graphs for research questions.
+
+  ACCEPTANCE TEST: When I submit a query, a graph with the results is returned
+
+USER STORY 4: As a researcher, I would like to have general graphs on display to identify research questions.
+
+  ACCEPTANCE TEST: When a user enters the system, a page with graphs is present.
 
 
 ### TASKS for the team to accomplish above user stories (larger tasks)
@@ -28,12 +36,20 @@ _As per sprint review meeting, having multiple graphs per filter will be priorit
 
 
 USER STORY 1: 
-* 
-* 
+* Link the Database to the new application 
 
 USER STORY 2: 
-* 
-* 
+* Login and signup pages
+* Graph page (general dashboard)
+* Query page (used for filters)
+
+USER STORY 3: 
+* Back-end query filter
+* Front-end query page design
+
+USER STORY 4: 
+* Back-end query design
+* Front-end graph page
 
 ## DAILY SCRUM MEETINGS
 
