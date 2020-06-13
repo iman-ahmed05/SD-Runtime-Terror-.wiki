@@ -26,7 +26,7 @@ This view depicts how the application is connected to the user by showing how da
 ### Activity Diagram
 This diagram shows the flow of the system according to the process the system will go through during each step. In this system the user enters their login details and will be granted access if their credentials are correct. From there the user will be sent to dashboard where they can either just view the main data displayed or filter the data to their liking.
 
-![Acticity Diagram without Admin](https://user-images.githubusercontent.com/61242987/80744003-47e9b600-8b1e-11ea-8bd2-d6b059165e36.png)
+![Activity_Diagram_Final](https://user-images.githubusercontent.com/61242987/84574768-13b61600-ada9-11ea-9357-01dcc0ac53b2.jpg)
 
 ### Sequence Diagram 
 This diagram shows the sequence in which the objects of the system interact with one another. The user will interact with the web page and the web page will interact with the database to retrieve the relevant data the user requires to login and to filter the data.
@@ -35,7 +35,7 @@ This diagram shows the sequence in which the objects of the system interact with
 
 ## Use-Case Diagram
 
-This diagram shows the functions of the system and the actors that participate in the system. We have 2 actors namely, Lecturer's and student Researcher's. The system has 3 cases(views) that both the actors can access.
+This diagram shows the functions of the system and the actors that participate in the system. We have 2 actors namely, Lecturer's and student Researcher's. The system has 5 cases(views) that both the actors can access.
 
 
-![Use-Case Diagram](https://user-images.githubusercontent.com/61242987/82738518-7121ee80-9d38-11ea-976e-7370a5520e88.jpg)
+![UseCase_diagram_Final](https://user-images.githubusercontent.com/61242987/84574791-3f390080-ada9-11ea-89f6-c7a3c5df6611.jpg)
