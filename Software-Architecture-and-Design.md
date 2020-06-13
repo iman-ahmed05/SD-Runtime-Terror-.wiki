@@ -38,4 +38,5 @@ This diagram shows the sequence in which the objects of the system interact with
 This diagram shows the functions of the system and the actors that participate in the system. We have 2 actors namely, Lecturer's and student Researcher's. The system has 5 cases(views) that both the actors can access.
 
 
-![UseCase_diagram_Final](https://user-images.githubusercontent.com/61242987/84574791-3f390080-ada9-11ea-89f6-c7a3c5df6611.jpg)
+![UseCase_diagram_Final](https://user-images.githubusercontent.com/61242987/84574845-8f17c780-ada9-11ea-992d-e5c88be3fdc0.jpg)
+
