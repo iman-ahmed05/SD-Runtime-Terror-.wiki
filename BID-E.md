@@ -48,6 +48,7 @@ This diagram is used to represent the behaviour of the application. It models th
 ### Class Diagram
 This diagram depicts a structural breakdown of the computational, communication and behavioural responsibilities of the system. It shows a breakdown of the different classes and related methods within the system. 
 
+![classdiagram](https://user-images.githubusercontent.com/61209797/84606988-a094c880-aeaa-11ea-8a63-8557000cae48.jpg)
 
 
 ## Physical View
