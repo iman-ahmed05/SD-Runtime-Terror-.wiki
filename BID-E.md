@@ -43,6 +43,7 @@ This diagram illustrates the different system components. The user will be inter
 ## Logical View
 
 ### State Diagram 
+This diagram is used to represent the behaviour of the application. It models the interactions that take place within the external entities and the system by showing the different states of the entity as well as the triggers/events that offset these states. 
 
 ### Class Diagram
 This diagram depicts a structural breakdown of the computational, communication and behavioural responsibilities of the system. It shows a breakdown of the different classes and related methods within the system. 
