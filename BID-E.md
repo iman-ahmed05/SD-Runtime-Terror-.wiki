@@ -45,6 +45,9 @@ This diagram illustrates the different system components. The user will be inter
 ### State Diagram 
 This diagram is used to represent the behaviour of the application. It models the interactions that take place within the external entities and the system by showing the different states of the entity as well as the triggers/events that offset these states. 
 
+![statechange](https://user-images.githubusercontent.com/61209797/84607006-c5893b80-aeaa-11ea-9143-5f511b67428f.jpg)
+
+
 ### Class Diagram
 This diagram depicts a structural breakdown of the computational, communication and behavioural responsibilities of the system. It shows a breakdown of the different classes and related methods within the system. 
 
