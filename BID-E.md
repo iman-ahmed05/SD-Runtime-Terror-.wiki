@@ -21,7 +21,15 @@ BID-E, Business Dashboard for Exclusion, is a dashboard built for researchers. T
 ### Framework Used: MVC ASP.Net
 
 # Project Backlog
-
+* The system should have user authentication to prevent any unwanted and unauthorized access to the data set
+* The system should have a sign up/register action to provide new researchers with a platform to access the data set
+* The system should be designed in a professional manner that is user friendly, has intuitive navigation, provides concise content, and contains strategic use of visuals (User Interface and Experience)
+* The system should be able to display the given data set on visually appealing graphs that are easy to interpret
+* The system should allow the user to apply filters on the data set which will return the relevant information on a graph/s
+* The system should provide a user friendly graph key for the researcher to identify the different attributes returned by a search/query
+* The system should allow the user to exit/logout at any given time of use
+* The software development team must document every section of the project for management and maintenance of the system
+* The software development team must follow test driven development to prevent bugs in the code
 
 # Software Architecture and Design
 ## Development View
